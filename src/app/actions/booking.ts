@@ -13,41 +13,44 @@ import {
 const MIN_FILL_MS = 3000; // faster than this is almost certainly a bot
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;
-const MAX_GLOBAL_PER_WINDOW = 60; // overall cap, so spoofed IPs can't flood the inbox
 const MAX_TRACKED_KEYS = 5000;
 
 // Best-effort per-instance limiter. On serverless hosts each instance has its
-// own memory, so this only blunts bursts; Turnstile is the stronger layer.
-const recent = new Map<string, number[]>();
-let globalHits: number[] = [];
+// own memory, so this only blunts bursts from one client; distributed floods
+// are for Turnstile (or the host's firewall), not for a global cap that would
+// let one attacker block every parent.
+const recent = new Map<string, number[]>(); // insertion order = oldest first
 
 function rateLimited(key: string): boolean {
   const now = Date.now();
   const live = (t: number) => now - t < WINDOW_MS;
 
-  globalHits = globalHits.filter(live);
-  globalHits.push(now);
-
-  // Drop expired entries so the map can't grow without bound.
-  if (recent.size >= MAX_TRACKED_KEYS) {
-    for (const [k, ts] of recent) if (!ts.some(live)) recent.delete(k);
-    if (recent.size >= MAX_TRACKED_KEYS) recent.clear();
-  }
-
   const hits = (recent.get(key) ?? []).filter(live);
   hits.push(now);
+  recent.delete(key); // re-insert so this key becomes the newest
   recent.set(key, hits);
-  return hits.length > MAX_PER_WINDOW || globalHits.length > MAX_GLOBAL_PER_WINDOW;
+
+  // Bound memory: drop expired keys, then evict the oldest ones.
+  if (recent.size > MAX_TRACKED_KEYS) {
+    for (const [k, ts] of recent) if (!ts.some(live)) recent.delete(k);
+    for (const k of recent.keys()) {
+      if (recent.size <= MAX_TRACKED_KEYS) break;
+      recent.delete(k);
+    }
+  }
+  return hits.length > MAX_PER_WINDOW;
 }
 
 /**
- * Client IP as seen by the hosting proxy. The left-most X-Forwarded-For entry
- * is client-controlled, so use the platform header or the right-most entry
- * (the one appended by the proxy in front of the app).
+ * Client IP for rate limiting. Set TRUSTED_IP_HEADER to the header your host
+ * sets and overwrites (e.g. "x-real-ip" or "x-vercel-forwarded-for"). Otherwise
+ * use the right-most X-Forwarded-For hop, the one added by the proxy in front
+ * of the app; the left-most entry is client-controlled.
  */
 function clientIp(h: Headers): string {
-  const platform = h.get("x-real-ip") ?? h.get("x-vercel-forwarded-for");
-  if (platform) return platform.trim();
+  const trusted = process.env.TRUSTED_IP_HEADER;
+  const fromTrusted = trusted ? h.get(trusted)?.trim() : undefined;
+  if (fromTrusted) return fromTrusted;
   const chain = h.get("x-forwarded-for")?.split(",").map((s) => s.trim()).filter(Boolean);
   return chain?.at(-1) ?? "unknown";
 }
