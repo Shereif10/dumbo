@@ -42,6 +42,24 @@ function rateLimited(key: string): boolean {
 }
 
 /**
+ * Key-independent ceiling on emails actually sent per window (per instance).
+ * Only successful sends are counted, so rejected or spoofed requests can't use
+ * it to lock legitimate parents out; it just bounds inbox flooding.
+ */
+const MAX_SENDS_PER_WINDOW = 40;
+let sends: number[] = [];
+
+function sendCeilingReached(): boolean {
+  const now = Date.now();
+  sends = sends.filter((t) => now - t < WINDOW_MS);
+  return sends.length >= MAX_SENDS_PER_WINDOW;
+}
+
+function recordSend(): void {
+  sends.push(Date.now());
+}
+
+/**
  * Client IP for rate limiting. Set TRUSTED_IP_HEADER to the header your host
  * sets and overwrites (e.g. "x-real-ip" or "x-vercel-forwarded-for"). Otherwise
  * use the right-most X-Forwarded-For hop, the one added by the proxy in front
@@ -115,9 +133,12 @@ export async function submitBooking(_prev: BookingState, form: FormData): Promis
   }
 
   const h = await headers();
-  if (rateLimited(clientIp(h))) return { status: "error", reason: "rateLimited", values };
+  if (rateLimited(clientIp(h)) || sendCeilingReached()) {
+    return { status: "error", reason: "rateLimited", values };
+  }
 
   const result = await sendEmail(`طلب زيارة جديد — ${values.parentName}`, emailText(values, locale));
+  if (result === "sent") recordSend();
 
   if (result === "notConfigured") {
     if (process.env.NODE_ENV !== "production") {
