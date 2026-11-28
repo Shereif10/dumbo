@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { useTranslations } from "next-intl";
 import { Menu, MessageCircle, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
@@ -86,13 +87,15 @@ export function Header() {
         </div>
       </div>
 
-      {open && (
+      {/* Portal to <body>: the header's backdrop-blur makes it the containing
+          block for fixed children, which squeezed the menu into the header. */}
+      {open && createPortal(
         <div
           id="mobile-menu"
           role="dialog"
           aria-modal="true"
           aria-label={t("common.menu")}
-          className="fixed inset-0 z-50 flex flex-col bg-offwhite lg:hidden"
+          className="fixed inset-0 z-[60] flex flex-col bg-offwhite lg:hidden"
         >
           <div className="container-site flex h-18 items-center justify-between">
             <Logo className="h-[34px] w-auto" />
@@ -128,7 +131,8 @@ export function Header() {
               {t("common.bookVisit")}
             </Link>
           </nav>
-        </div>
+        </div>,
+        document.body,
       )}
     </header>
   );
