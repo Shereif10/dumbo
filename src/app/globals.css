@@ -1,26 +1,91 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * DUMBO brand tokens — source: Dumbo Guideline.pdf (colour palette pages).
+ * Extra tokens marked (derived) were added for WCAG AA contrast.
+ */
+@theme {
+  /* Primary palette */
+  --color-blue: #4da9d9;
+  --color-mint: #86cebe;
+  --color-yellow: #ffd76b;
+  --color-offwhite: #f5f6f6;
+  --color-charcoal: #3a3c3d;
+
+  /* Secondary palette */
+  --color-blue-deep: #4489c8; /* hex to be confirmed with designer */
+  --color-coral: #f38166; /* decorative only, not for text */
+  --color-pink: #fad5e0;
+  --color-cream: #f3ede4;
+
+  /* Derived */
+  --color-ink-blue: #1f6e9a; /* links / interactive text, ≥4.5:1 on white & cream */
+  --color-logo-white: #f9f8f2;
+
+  /* Typography — Playpen Sans Arabic covers Arabic + Latin.
+     Bobamilk (English display) is pending a web licence. */
+  --font-sans: var(--font-playpen), ui-rounded, system-ui, sans-serif;
+  --font-display: var(--font-playpen), ui-rounded, system-ui, sans-serif;
+
+  /* Radii */
+  --radius-field: 12px;
+  --radius-card: 24px;
+  --radius-media: 40px;
+
+  /* Layout */
+  --container-site: 1280px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+  body {
+    background: var(--color-offwhite);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Arabic needs more room between lines and no tracking. */
+  :lang(ar) body {
+    line-height: 1.75;
+  }
+  :lang(en) body {
+    line-height: 1.6;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-ink-blue);
+    outline-offset: 3px;
+    border-radius: 6px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@utility container-site {
+  width: 100%;
+  max-width: var(--container-site);
+  margin-inline: auto;
+  padding-inline: 16px;
+  @media (width >= 48rem) {
+    padding-inline: 32px;
+  }
+}
+
+/* Soft grainy brand blob (approximation of the guideline's blurred shapes). */
+@utility blob {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(40px);
+  opacity: 0.55;
+  pointer-events: none;
 }

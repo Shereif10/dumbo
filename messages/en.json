@@ -1,0 +1,728 @@
+{
+  "meta": {
+    "title": "DUMBO Nursery | More than a nursery, a second home",
+    "description": "DUMBO Nursery in New Banha: Montessori, languages, on-site healthcare, safety, transport, and evening and overnight hosting. Book a visit."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "bookVisit": "Book a visit",
+    "whatsapp": "WhatsApp",
+    "call": "Call us",
+    "menu": "Menu",
+    "close": "Close",
+    "switchLanguage": "عربي",
+    "switchLanguageLabel": "التحويل للعربية",
+    "pending": "Awaiting nursery confirmation",
+    "contactForDetails": "Contact us for details",
+    "learnMore": "Learn more",
+    "readMore": "Read more"
+  },
+  "nav": {
+    "about": "About",
+    "programs": "Programs",
+    "learning": "Learning & Activities",
+    "facilities": "Facilities",
+    "safety": "Safety & Care",
+    "services": "Services",
+    "admissions": "Admissions",
+    "contact": "Contact",
+    "team": "Our team",
+    "gallery": "Gallery"
+  },
+  "hero": {
+    "eyebrow": "DUMBO Nursery · New Banha",
+    "titleLine1": "More than a nursery,",
+    "titleLine2": "a second home.",
+    "lead": "We care for every child's own needs and personality, in a safe and healthy setting where learning starts with play and discovery.",
+    "hoursLabel": "Opening hours",
+    "morning": "Morning 7am – 3pm",
+    "evening": "Evening 4pm – 9pm",
+    "locationLabel": "Location",
+    "location": "El Zohour El Gedida, New Banha"
+  },
+  "why": {
+    "eyebrow": "Why DUMBO?",
+    "title": "Details that make a difference",
+    "items": {
+      "montessori": {
+        "title": "Montessori & skills",
+        "body": "A dedicated space for skills development and Montessori activities that build independence, focus and self-reliance."
+      },
+      "languages": {
+        "title": "Languages from the start",
+        "body": "English as a main language and Arabic as the mother tongue, with French and German as separate subjects."
+      },
+      "safety": {
+        "title": "Safety in every detail",
+        "body": "Security cameras, security staff, civil-protection arrangements, and children handed only to authorised adults."
+      },
+      "health": {
+        "title": "Healthcare on site",
+        "body": "A specialised clinic and nurses, plus a doctor with fixed hours who also comes in whenever needed."
+      },
+      "transport": {
+        "title": "Supervised transport",
+        "body": "Nursery transport with bus supervisors on every ride."
+      },
+      "hosting": {
+        "title": "Evening & overnight hosting",
+        "body": "An evening session for children, and overnight hosting when your child needs to stay the night."
+      }
+    }
+  },
+  "programs": {
+    "eyebrow": "Programs",
+    "title": "A place for every stage",
+    "lead": "Classrooms equipped for each age group, with activities designed around the child.",
+    "ageLabel": "Age",
+    "items": {
+      "baby": {
+        "name": "Baby Class",
+        "title": "Baby Class",
+        "body": "A room dedicated to our youngest children, with gentle care and reassuring routines."
+      },
+      "toddler": {
+        "name": "Toddler Class",
+        "title": "Toddler Class",
+        "body": "Movement, exploration and first words, with a familiar hand always close by."
+      },
+      "preschool": {
+        "name": "Preschool",
+        "title": "Preschool",
+        "body": "Language, problem-solving and social skills, until your child is ready for school."
+      }
+    }
+  },
+  "learning": {
+    "eyebrow": "Learning & languages",
+    "title": "Learning, discovering and enjoying it all at once",
+    "subjectsTitle": "Subjects",
+    "subjects": {
+      "montessori": "Montessori",
+      "english": "English",
+      "arabic": "Arabic",
+      "french": "French",
+      "german": "German",
+      "quran": "Quran & Sunnah",
+      "problemSolving": "Problem-solving"
+    },
+    "curriculumNote": "International curriculum details",
+    "activitiesTitle": "Activities",
+    "activities": {
+      "art": {
+        "title": "Art & creativity",
+        "body": "Drawing, colouring and handicrafts."
+      },
+      "sensory": {
+        "title": "Sensory play",
+        "body": "Exploring colours, shapes and textures."
+      },
+      "movement": {
+        "title": "Movement & sport",
+        "body": "Balance, coordination and physical skills, in a dedicated games area."
+      },
+      "story": {
+        "title": "Storytelling",
+        "body": "Imagination, language and a love of reading."
+      },
+      "group": {
+        "title": "Group activities",
+        "body": "Communication, teamwork and social skills."
+      },
+      "explore": {
+        "title": "Explore & experiment",
+        "body": "Simple experiments that grow curiosity and thinking."
+      }
+    },
+    "cornersNote": "Every activity has its own corner, so we can care about the details."
+  },
+  "facilities": {
+    "eyebrow": "Facilities",
+    "title": "A place built to a child's size",
+    "photosPending": "Photos of the space after fit-out and photography",
+    "items": {
+      "babyRoom": "Baby Room",
+      "montessoriRoom": "Montessori & Activity Room",
+      "playArea": "Play & movement area",
+      "artHall": "Art & creativity hall",
+      "dining": "Dining area",
+      "clinic": "Clinic",
+      "bathrooms": "Child-sized bathrooms",
+      "reception": "Reception & parent services office"
+    }
+  },
+  "safety": {
+    "eyebrow": "Safety & care",
+    "title": "Your child's safety comes first",
+    "message": "A child's safety, comfort and their family's trust are our priority in every part of their day at DUMBO.",
+    "groups": {
+      "security": {
+        "title": "Security",
+        "items": [
+          "Security cameras",
+          "Security staff",
+          "Civil-protection arrangements and procedures",
+          "Emergency and evacuation procedures"
+        ]
+      },
+      "health": {
+        "title": "Health",
+        "items": [
+          "Specialised clinic for primary care",
+          "Nurses",
+          "A doctor with fixed hours, plus extra visits when needed",
+          "Staff trained in first aid"
+        ]
+      },
+      "daily": {
+        "title": "A safe day",
+        "items": [
+          "Continuous supervision by teachers and supervisors",
+          "Children handed only to authorised adults",
+          "Bus supervisors on transport",
+          "Meal safety and attention to food allergies"
+        ]
+      },
+      "environment": {
+        "title": "Environment",
+        "items": [
+          "Age-appropriate, safe classrooms and furniture",
+          "Regular cleaning and sterilisation",
+          "Protecting children's privacy and their emotional and physical safety"
+        ]
+      }
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Services that make your day easier",
+    "items": {
+      "transport": {
+        "title": "Transport",
+        "body": "Nursery transport for children, supervised by bus supervisors."
+      },
+      "evening": {
+        "title": "Evening hosting",
+        "body": "An evening session for children from 4pm to 9pm."
+      },
+      "overnight": {
+        "title": "Overnight hosting",
+        "body": "Your child can stay the night at the nursery, for ages up to pre-school."
+      }
+    }
+  },
+  "firstDays": {
+    "eyebrow": "The first days",
+    "title": "Safe separation, step by step",
+    "body": "We know the first days away from home matter to your child and to you. At your interview we'll walk you through how we help your child settle in calmly.",
+    "pendingNote": "Settling-in plan details"
+  },
+  "management": {
+    "eyebrow": "Management",
+    "title": "Who runs DUMBO?",
+    "name": "Ms. Salma Salah",
+    "role": "Nursery Manager",
+    "qualifications": [
+      "Graduate of the Faculty of Early Childhood Education, English section, Cairo University",
+      "Early-education experience from 2019 to 2025 as a KG English Teacher",
+      "Jolly Phonics training certificate",
+      "Nursery Management certificate"
+    ],
+    "communicationTitle": "Always in touch",
+    "communication": "We share your child's progress with you, not only in learning but socially and emotionally too."
+  },
+  "visit": {
+    "eyebrow": "Book a visit",
+    "title": "Come and see for yourself",
+    "lead": "Leave your details and we'll call you to arrange your interview and visit.",
+    "steps": [
+      "Fill in the form",
+      "We call to set a time",
+      "Visit and meet us"
+    ],
+    "form": {
+      "parentName": "Parent's name",
+      "phone": "Mobile number",
+      "isWhatsapp": "This number is on WhatsApp",
+      "childAge": "Child's age",
+      "childAgePlaceholder": "e.g. 1 year 3 months",
+      "program": "Class of interest",
+      "programPlaceholder": "Choose",
+      "notSure": "Not sure yet",
+      "contactTime": "Best time to call",
+      "contactTimes": {
+        "morning": "Morning",
+        "afternoon": "Afternoon",
+        "evening": "Evening"
+      },
+      "message": "Message (optional)",
+      "consent": "I agree that my details are used only to contact me about this booking.",
+      "privacy": "Privacy policy",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "successTitle": "We got your request!",
+      "successBody": "We will call you soon to arrange your interview and visit.",
+      "errors": {
+        "required": "This field is required.",
+        "invalidPhone": "Enter a valid mobile number, e.g. 01XXXXXXXXX.",
+        "tooLong": "This is longer than allowed.",
+        "rateLimited": "Too many requests from this device. Please try again later or message us on WhatsApp.",
+        "notConfigured": "Sending is unavailable right now. Please message or call us.",
+        "failed": "Something went wrong while sending. Please try again or message us on WhatsApp."
+      }
+    }
+  },
+  "footer": {
+    "tagline": "More than a nursery, a second home.",
+    "addressLabel": "Address",
+    "address": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Ibn El Rayyan St., New Banha",
+    "hoursLabel": "Hours",
+    "explore": "Explore",
+    "contactLabel": "Contact",
+    "privacy": "Privacy policy",
+    "rights": "DUMBO Nursery. All rights reserved.",
+    "ctaTitle": "Ready to visit DUMBO?",
+    "ctaBody": "Book a visit and come meet the place and the team.",
+    "groupDiscover": "Discover DUMBO",
+    "groupParents": "For parents",
+    "followUs": "Follow us"
+  },
+  "pages": {
+    "about": {
+      "title": "About DUMBO",
+      "lead": "More than a nursery, a second home. A new place in New Banha, and a different one.",
+      "beliefsTitle": "What we believe",
+      "beliefs": [
+        {
+          "title": "Every child is special",
+          "body": "We care for each child's own needs and personality, because difference is what makes every child special."
+        },
+        {
+          "title": "A space for skills",
+          "body": "That's why we created a dedicated space for skills development and Montessori."
+        },
+        {
+          "title": "Language is the future",
+          "body": "We focus on language because it's the future of the next generation."
+        },
+        {
+          "title": "Safe and healthy",
+          "body": "A safe, healthy environment for children, visible in how the space is equipped."
+        },
+        {
+          "title": "Activities, not just play",
+          "body": "We care about art and movement activities, not play alone."
+        },
+        {
+          "title": "Partnership with parents",
+          "body": "Continuous communication with parents, sharing their child's learning, social and emotional progress."
+        }
+      ]
+    },
+    "programs": {
+      "title": "Programs",
+      "lead": "Three stages, each with its own classroom and age-appropriate activities.",
+      "viewProgram": "Program details",
+      "backToPrograms": "All programs",
+      "focusTitle": "What we focus on",
+      "focus": {
+        "baby": [
+          "Gentle care and reassuring routines",
+          "Sensory play with colours, shapes and textures",
+          "Stories and songs for early language"
+        ],
+        "toddler": [
+          "Movement, balance and coordination",
+          "Exploration and simple experiments",
+          "First words in Arabic and English",
+          "Group activities and first friendships"
+        ],
+        "preschool": [
+          "Languages: English and Arabic, with French and German as separate subjects",
+          "Problem-solving and thinking",
+          "Quran & Sunnah",
+          "Social skills and independence, ready for school"
+        ]
+      },
+      "roomTitle": "Classroom",
+      "rooms": {
+        "baby": "The Baby Room, dedicated to our youngest children.",
+        "toddler": "A classroom equipped for this age group.",
+        "preschool": "A classroom equipped for this age group."
+      },
+      "dayTitle": "A child's day",
+      "dayPending": "Daily schedule for each stage"
+    },
+    "learning": {
+      "title": "Learning & Activities",
+      "lead": "Montessori, languages and age-appropriate activities, so children learn, discover and enjoy it all at once."
+    },
+    "facilities": {
+      "title": "Facilities",
+      "lead": "Classrooms equipped for every age group, and a place for every activity."
+    },
+    "safety": {
+      "title": "Safety & Care",
+      "lead": "Safety is one of the things we care about most. Here's what we actually do, every day."
+    },
+    "services": {
+      "title": "Services",
+      "lead": "Services that make family life easier, from transport to evening and overnight hosting.",
+      "hoursTitle": "Opening hours",
+      "academyNote": "Evening academy (courses and foundation classes)"
+    },
+    "admissions": {
+      "title": "Admissions",
+      "lead": "Simple steps from your first question to your child joining DUMBO.",
+      "stepsTitle": "Steps",
+      "steps": [
+        {
+          "title": "Leave your details",
+          "body": "Fill in the booking form or message us on WhatsApp."
+        },
+        {
+          "title": "We call you",
+          "body": "We get in touch to arrange your interview."
+        },
+        {
+          "title": "Interview & visit",
+          "body": "Visit us, meet the team, see the space and ask anything."
+        },
+        {
+          "title": "Registration",
+          "body": "We complete the registration together."
+        }
+      ],
+      "whoTitle": "Who can join?",
+      "whoBody": "Children from babies up to pre-school age, in three stages: Baby Class, Toddler Class and Preschool.",
+      "detailsTitle": "Registration details",
+      "details": {
+        "ages": "Exact ages for each stage",
+        "documents": "Required documents",
+        "fees": "Fees"
+      },
+      "faqTitle": "FAQ",
+      "faq": [
+        {
+          "q": "What are your opening hours?",
+          "a": "Morning session 7am–3pm, evening session 4pm–9pm."
+        },
+        {
+          "q": "Where is the nursery?",
+          "a": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Ibn El Rayyan St., New Banha."
+        },
+        {
+          "q": "Do you offer transport?",
+          "a": "Yes, nursery transport with bus supervisors."
+        },
+        {
+          "q": "Do you offer overnight hosting?",
+          "a": "Yes, your child can stay the night, for ages up to pre-school. Contact us for times and conditions."
+        },
+        {
+          "q": "Is there a doctor at the nursery?",
+          "a": "There's a specialised clinic and nurses, plus a doctor with fixed hours who also comes in whenever needed."
+        },
+        {
+          "q": "Which languages will my child learn?",
+          "a": "English as a main language and Arabic as the mother tongue, with French and German as separate subjects, plus Quran & Sunnah."
+        },
+        {
+          "q": "Who can pick up my child?",
+          "a": "We hand children only to authorised adults."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contact us",
+      "lead": "Book a visit or ask us anything.",
+      "detailsTitle": "Contact details",
+      "mapPending": "Map",
+      "phonePending": "Phone and WhatsApp"
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "draftNote": "Draft awaiting the nursery's review",
+      "sections": [
+        {
+          "title": "What we collect",
+          "body": "When you fill in the booking form we collect: parent's name, mobile number, child's age, class of interest, best time to call, and your message if you write one. We don't ask for the child's full name or any health information."
+        },
+        {
+          "title": "How we use it",
+          "body": "Only to contact you about your visit or interview request."
+        },
+        {
+          "title": "How long we keep it",
+          "body": "To be set with the nursery before launch."
+        },
+        {
+          "title": "Your rights",
+          "body": "You can ask us to correct or delete your details at any time by contacting us."
+        }
+      ]
+    },
+    "notFound": {
+      "title": "Page not found",
+      "body": "The link may have changed.",
+      "home": "Back to home"
+    }
+  },
+  "photos": {
+    "heroBlocks": "A toddler building a tower of wooden blocks",
+    "discoverWooden": "A child concentrating on wooden toys",
+    "programBaby": "A baby playing with a colourful duck toy",
+    "programToddler": "Two toddlers playing with colourful blocks",
+    "programPreschool": "Three children in a colourful classroom",
+    "activityArt": "A happy girl showing her paint-covered hands",
+    "activityStory": "A teacher reading a story to a group of children",
+    "activityClay": "Children shaping clay in the classroom",
+    "firstDaysBackpack": "A mother adjusting her son's school backpack",
+    "teamCircle": "A teacher sitting on the floor reading with children",
+    "learningAlphabet": "Teachers showing children the alphabet",
+    "learningMontessori": "A child arranging wooden number blocks"
+  },
+  "home": {
+    "heroSticker": "Little people. Big possibilities.",
+    "whyIntro": "We care for every child's own needs and personality, because difference is what makes every child special.",
+    "whyCaption": "Their pace. Their personality. Their place.",
+    "learningSticker": "Here, play has a purpose.",
+    "programsSticker": "Little steps. Big journeys.",
+    "activitiesTitle": "Small moments. Big development.",
+    "activitiesLead": "Messy hands. Busy minds. Happy hearts.",
+    "peopleCaption": "Connection comes before everything.",
+    "bandEyebrow": "The next chapter starts with hello",
+    "bandTitle": "Come and see it yourself",
+    "bandBody": "Some things you need to feel. Meet the people, explore the spaces and picture your little one here.",
+    "photoNote": "Current photos are illustrative until the nursery is photographed.",
+    "stats": {
+      "stages": "learning stages",
+      "languages": "languages",
+      "rooms": "equipped spaces",
+      "sessions": "sessions, morning & evening"
+    },
+    "badge": "MORE THAN A NURSERY • A SECOND HOME • "
+  },
+  "draft": {
+    "label": "Draft content",
+    "hint": "Draft information until confirmed by the nursery",
+    "legend": "Items marked “Draft content” are placeholders until the nursery provides the official information.",
+    "ages": {
+      "baby": "6 months to 18 months",
+      "toddler": "18 months to 3 years",
+      "preschool": "3 years until school"
+    },
+    "curriculum": "A play-based international curriculum covering language, early maths, science, art and social skills, adapted to each age group.",
+    "firstDaysSteps": [
+      {
+        "title": "Day 1",
+        "body": "A short visit with a parent so your child can meet the class and teacher."
+      },
+      {
+        "title": "Days 2–3",
+        "body": "A parent stays close for part of the time, which grows gradually."
+      },
+      {
+        "title": "Days 4–5",
+        "body": "Your child spends most of the day with us, with messages and photos to reassure you."
+      },
+      {
+        "title": "After a week",
+        "body": "A full day, with ongoing updates on how they're settling."
+      }
+    ],
+    "schedule": {
+      "baby": [
+        [
+          "7:00",
+          "Calm arrival and free play"
+        ],
+        [
+          "8:30",
+          "Breakfast"
+        ],
+        [
+          "9:30",
+          "Sensory play and songs"
+        ],
+        [
+          "10:30",
+          "Morning nap"
+        ],
+        [
+          "12:00",
+          "Lunch"
+        ],
+        [
+          "12:30",
+          "Play and stories"
+        ],
+        [
+          "2:30",
+          "Snack and getting ready to go home"
+        ]
+      ],
+      "toddler": [
+        [
+          "7:00",
+          "Arrival and free play"
+        ],
+        [
+          "8:30",
+          "Breakfast"
+        ],
+        [
+          "9:00",
+          "Morning circle and new words"
+        ],
+        [
+          "10:00",
+          "Montessori and sensory play"
+        ],
+        [
+          "11:00",
+          "Movement and games"
+        ],
+        [
+          "12:00",
+          "Lunch"
+        ],
+        [
+          "12:30",
+          "Rest"
+        ],
+        [
+          "2:30",
+          "Snack and getting ready to go home"
+        ]
+      ],
+      "preschool": [
+        [
+          "7:00",
+          "Arrival and free play"
+        ],
+        [
+          "8:30",
+          "Breakfast"
+        ],
+        [
+          "9:00",
+          "Morning circle and languages"
+        ],
+        [
+          "10:00",
+          "Montessori and problem-solving"
+        ],
+        [
+          "11:00",
+          "Sport and movement"
+        ],
+        [
+          "12:00",
+          "Lunch"
+        ],
+        [
+          "12:30",
+          "Quran & Sunnah and stories"
+        ],
+        [
+          "1:30",
+          "Art and creativity"
+        ],
+        [
+          "2:30",
+          "Snack and getting ready to go home"
+        ]
+      ]
+    },
+    "academy": {
+      "title": "Evening academy",
+      "body": "Evening courses such as reading and writing foundations, English with Jolly Phonics, and Quran memorisation."
+    },
+    "overnight": "9pm to 7am by advance booking, with a night supervisor and a prepared sleep room.",
+    "days": "Saturday to Thursday",
+    "documents": [
+      "Copy of the child's birth certificate",
+      "Copy of the vaccination card",
+      "Copy of a parent's national ID",
+      "4 passport photos of the child",
+      "Health information form"
+    ],
+    "fees": "Fees are explained at the interview, based on the program and services you choose.",
+    "phone": "01X XXXX XXXX",
+    "email": "info@dumbo-nursery.com",
+    "social": "@dumbo.nursery",
+    "mapNote": "Approximate location in New Banha",
+    "retention": "We keep request details for 6 months, then delete them, unless you enrol your child with us.",
+    "rooms": {
+      "babyRoom": "Safe cots, soft flooring and a quiet feeding corner.",
+      "montessoriRoom": "Child-height shelves and wooden Montessori materials.",
+      "playArea": "A wide space for movement and balance games.",
+      "artHall": "Drawing tables, safe paints and a wall to display work.",
+      "dining": "Small tables and meals that respect allergies.",
+      "clinic": "A check-up and first-aid corner supervised by a nurse.",
+      "bathrooms": "Child-sized sinks and toilets.",
+      "reception": "A comfortable place to welcome parents and answer questions."
+    },
+    "team": {
+      "title": "Our team",
+      "lead": "The team is being completed before opening. These are the roles that will be with your child every day.",
+      "roles": [
+        {
+          "role": "Nursery Manager",
+          "name": "Ms. Salma Salah",
+          "confirmed": true
+        },
+        {
+          "role": "Nursery doctor",
+          "name": "Name coming soon",
+          "confirmed": false
+        },
+        {
+          "role": "Nurses",
+          "name": "Names coming soon",
+          "confirmed": false
+        },
+        {
+          "role": "Speech & skills specialist",
+          "name": "Name coming soon",
+          "confirmed": false
+        },
+        {
+          "role": "Montessori & language teachers",
+          "name": "Names coming soon",
+          "confirmed": false
+        },
+        {
+          "role": "Bus supervisors",
+          "name": "Names coming soon",
+          "confirmed": false
+        }
+      ]
+    },
+    "gallery": {
+      "title": "Gallery",
+      "lead": "A glimpse of DUMBO's spirit. Real photos of the space and children will be added after the shoot."
+    }
+  },
+  "uniform": {
+    "eyebrow": "DUMBO uniform",
+    "title": "A comfy uniform in DUMBO colours",
+    "lead": "Designed from the DUMBO identity, comfortable for moving and playing all day.",
+    "items": {
+      "summer": {
+        "title": "Summer set",
+        "body": "Polo shirt and shorts."
+      },
+      "winter": {
+        "title": "Winter set",
+        "body": "Long-sleeve polo and joggers."
+      },
+      "vest": {
+        "title": "Vest",
+        "body": "A puffer vest for cooler days."
+      }
+    },
+    "note": "Uniform images are from the brand identity designs."
+  }
+}
