@@ -17,7 +17,7 @@ export function LanguageSwitch({ className = "" }: { className?: string }) {
       lang={next}
       aria-label={t("switchLanguageLabel")}
       onClick={() => router.replace(pathname, { locale: next })}
-      className={`inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-semibold text-charcoal hover:bg-charcoal/5 ${className}`}
+      className={`inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm font-semibold whitespace-nowrap text-charcoal hover:bg-charcoal/5 ${className}`}
     >
       <Languages aria-hidden className="size-4" />
       {t("switchLanguage")}

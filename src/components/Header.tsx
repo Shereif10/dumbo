@@ -39,14 +39,14 @@ export function Header() {
           <Logo priority className="h-[34px] w-auto md:h-[44px]" />
         </Link>
 
-        <nav aria-label={t("common.menu")} className="ms-6 hidden lg:block">
-          <ul className="flex items-center gap-1">
+        <nav aria-label={t("common.menu")} className="ms-4 hidden min-w-0 xl:block">
+          <ul className="flex items-center gap-0.5">
             {headerItems.map((item) => (
               <li key={item.key}>
                 <Link
                   href={item.href}
                   aria-current={pathname.startsWith(item.href) ? "page" : undefined}
-                  className="rounded-full px-3 py-2 text-[0.95rem] font-medium text-charcoal hover:bg-charcoal/5 aria-[current=page]:bg-charcoal/10"
+                  className="block rounded-full px-3 py-2 text-[0.95rem] font-medium whitespace-nowrap text-charcoal hover:bg-charcoal/5 aria-[current=page]:bg-charcoal/10"
                 >
                   {t(`nav.${item.key}`)}
                 </Link>
@@ -55,22 +55,25 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="ms-auto flex items-center gap-1 md:gap-2">
+        <div className="ms-auto flex shrink-0 items-center gap-1 md:gap-2">
           <LanguageSwitch />
           {wa && (
             <a
               href={wa}
               target="_blank"
               rel="noopener"
-              className="hidden min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-semibold hover:bg-charcoal/5 md:inline-flex"
+              aria-label={t("common.whatsapp")}
+              title={t("common.whatsapp")}
+              className="hidden min-h-11 items-center gap-1.5 rounded-full px-3 text-sm font-semibold whitespace-nowrap hover:bg-charcoal/5 md:inline-flex"
             >
-              <MessageCircle aria-hidden className="size-4" />
-              {t("common.whatsapp")}
+              <MessageCircle aria-hidden className="size-5 2xl:size-4" />
+              {/* Label only on very wide screens; icon-only keeps the bar from crowding. */}
+              <span className="hidden 2xl:inline">{t("common.whatsapp")}</span>
             </a>
           )}
           {/* Mobile uses the bottom action bar instead. */}
           <div className="hidden md:block">
-            <Link href={bookHref} className={buttonClass("primary")}>
+            <Link href={bookHref} className={buttonClass("primary", "whitespace-nowrap")}>
               {t("common.bookVisit")}
             </Link>
           </div>
@@ -79,7 +82,7 @@ export function Header() {
             onClick={() => setOpen(true)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="inline-flex size-11 items-center justify-center rounded-full hover:bg-charcoal/5 lg:hidden"
+            className="inline-flex size-11 shrink-0 items-center justify-center rounded-full hover:bg-charcoal/5 xl:hidden"
           >
             <Menu aria-hidden className="size-6" />
             <span className="sr-only">{t("common.menu")}</span>
@@ -95,7 +98,7 @@ export function Header() {
           role="dialog"
           aria-modal="true"
           aria-label={t("common.menu")}
-          className="fixed inset-0 z-[60] flex flex-col bg-offwhite lg:hidden"
+          className="fixed inset-0 z-[60] flex flex-col bg-offwhite xl:hidden"
         >
           <div className="container-site flex h-18 items-center justify-between">
             <Logo className="h-[34px] w-auto" />
