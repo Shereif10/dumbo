@@ -1,7 +1,7 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
-import { type PhotoKey, photos } from "@/config/photos";
+import { type PhotoKey, photoPosition, photos } from "@/config/photos";
 
 /**
  * Organic photo frames inspired by the Figma homepage: arches, soft blobs,
@@ -45,6 +45,7 @@ export async function ShapedPhoto({
         sizes={sizes}
         priority={priority}
         className="object-cover"
+        style={photoPosition[photo] ? { objectPosition: photoPosition[photo] } : undefined}
       />
     </div>
   );
