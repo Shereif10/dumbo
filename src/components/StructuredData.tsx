@@ -1,10 +1,10 @@
 import { getTranslations } from "next-intl/server";
-import { site } from "@/config/site";
+import { intlPhone, site } from "@/config/site";
 import { siteUrl } from "@/lib/seo";
 
 /**
  * schema.org ChildCare (a LocalBusiness) for the nursery.
- * Only confirmed facts. Opening days, phone and geo coordinates are added once
+ * Only confirmed facts. Opening days and geo coordinates are added once
  * the nursery confirms them (openingHoursSpecification needs days of the week).
  */
 export async function StructuredData({ locale }: { locale: string }) {
@@ -31,7 +31,7 @@ export async function StructuredData({ locale }: { locale: string }) {
       addressRegion: locale === "ar" ? "القليوبية" : "Qalyubia",
       addressCountry: "EG",
     },
-    ...(site.phone ? { telephone: site.phone } : {}),
+    ...(site.phones.length ? { telephone: site.phones.map((p) => intlPhone(p.number)) } : {}),
     ...(site.email ? { email: site.email } : {}),
     ...(sameAs.length ? { sameAs } : {}),
   };

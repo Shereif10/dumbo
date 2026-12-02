@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { getTranslations } from "next-intl/server";
 import { ArrowLeft, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Link } from "@/i18n/navigation";
-import { site, whatsappHref } from "@/config/site";
+import { site, telHref, whatsappHref } from "@/config/site";
 import { bookHref } from "./nav";
 import { Draft } from "./Draft";
 import { Flower } from "./Shapes";
@@ -161,12 +161,18 @@ export async function Footer() {
                 <p>{t("hero.evening")}</p>
               </ContactRow>
               <ContactRow icon={<Phone aria-hidden className="size-4" />}>
-                <p dir="ltr" className="text-start">{site.phone ?? t("draft.phone")}</p>
+                {site.phones.map((p) => (
+                  <p key={p.key}>
+                    <a dir="ltr" href={telHref(p.number)} className="inline-block text-start hover:text-yellow">
+                      {p.number}
+                    </a>
+                  </p>
+                ))}
               </ContactRow>
               <ContactRow icon={<Mail aria-hidden className="size-4" />}>
                 <p dir="ltr" className="truncate text-start">{site.email ?? t("draft.email")}</p>
               </ContactRow>
-              {(!site.phone || !site.email) && (
+              {!site.email && (
                 <li>
                   <Draft tone="dark" />
                 </li>

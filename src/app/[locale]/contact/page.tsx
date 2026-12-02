@@ -3,7 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Clock, MapPin, Phone } from "lucide-react";
 import { pageMetadata } from "@/lib/metadata";
 import { ShapedPhoto } from "@/components/Shapes";
-import { site } from "@/config/site";
+import { site, telHref } from "@/config/site";
 import { PageHero, Section } from "@/components/ui";
 import { Draft } from "@/components/Draft";
 import { Visit } from "@/components/sections/Visit";
@@ -36,16 +36,25 @@ export default async function ContactPage() {
           </div>
           <div className="rounded-[var(--radius-card)] bg-white p-6 ring-1 ring-charcoal/5">
             <Phone aria-hidden className="size-6 text-ink-blue" />
-            <h3 className="mt-3 font-bold">{t("pages.contact.phonePending")}</h3>
-            {site.phone ? (
-              <p dir="ltr" className="mt-1 text-start">{site.phone}</p>
-            ) : (
-              <div className="mt-1 space-y-1">
-                <p dir="ltr" className="text-start">{t("draft.phone")}</p>
-                <p dir="ltr" className="text-start">{t("draft.email")}</p>
-                <Draft className="mt-1" />
-              </div>
-            )}
+            <h3 className="mt-3 font-bold">{t("footer.contactLabel")}</h3>
+            <ul className="mt-1 space-y-1">
+              {site.phones.map((p) => (
+                <li key={p.key} className="flex flex-wrap items-baseline gap-x-2">
+                  <span className="text-sm text-charcoal/70">{t(`pages.contact.${p.key}`)}:</span>
+                  <a dir="ltr" href={telHref(p.number)} className="font-semibold text-ink-blue hover:underline">
+                    {p.number}
+                  </a>
+                </li>
+              ))}
+              {site.email ? (
+                <li dir="ltr" className="text-start">{site.email}</li>
+              ) : (
+                <li className="flex flex-wrap items-center gap-2">
+                  <span dir="ltr">{t("draft.email")}</span>
+                  <Draft />
+                </li>
+              )}
+            </ul>
           </div>
         </div>
         {/* Map: approximate area until the exact Google Maps pin is provided. */}

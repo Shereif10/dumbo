@@ -4,7 +4,11 @@
  * instead of inventing values.
  */
 export const site = {
-  phone: null as string | null, // e.g. "+20 1X XXXX XXXX"
+  // Local format. The first one is used for the "Call" button.
+  phones: [
+    { key: "landline", number: "0133200040" },
+    { key: "mobile", number: "01515290389" },
+  ] as const,
   whatsapp: null as string | null, // digits only, international format, e.g. "2010XXXXXXXX"
   email: null as string | null,
   instagram: null as string | null,
@@ -16,6 +20,16 @@ export function whatsappHref(): string | null {
   return site.whatsapp ? `https://wa.me/${site.whatsapp}` : null;
 }
 
+export function telHref(number: string): string {
+  return `tel:${number.replace(/\s+/g, "")}`;
+}
+
+/** Egyptian local number to international format: 0133200040 -> +20133200040. */
+export function intlPhone(number: string): string {
+  return `+20${number.replace(/\s+/g, "").replace(/^0/, "")}`;
+}
+
 export function phoneHref(): string | null {
-  return site.phone ? `tel:${site.phone.replace(/\s+/g, "")}` : null;
+  const first = site.phones[0];
+  return first ? telHref(first.number) : null;
 }

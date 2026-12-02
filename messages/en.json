@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "DUMBO Nursery | More than a nursery, a second home",
-    "description": "DUMBO Nursery in New Banha: Montessori, languages, on-site healthcare, safety, transport, and evening and overnight hosting. Book a visit."
+    "description": "DUMBO Nursery in New Banha: Montessori, languages, on-site healthcare, safety, transport, and evening hosting. Book a visit."
   },
   "common": {
     "skip": "Skip to content",
@@ -65,8 +65,8 @@
         "body": "Nursery transport with bus supervisors on every ride."
       },
       "hosting": {
-        "title": "Evening & overnight hosting",
-        "body": "An evening session for children, and overnight hosting when your child needs to stay the night."
+        "title": "Evening hosting",
+        "body": "An evening session for children, from 4pm to 9pm."
       }
     }
   },
@@ -204,10 +204,6 @@
       "evening": {
         "title": "Evening hosting",
         "body": "An evening session for children from 4pm to 9pm."
-      },
-      "overnight": {
-        "title": "Overnight hosting",
-        "body": "Your child can stay the night at the nursery, for ages up to pre-school."
       }
     }
   },
@@ -275,7 +271,7 @@
   "footer": {
     "tagline": "More than a nursery, a second home.",
     "addressLabel": "Address",
-    "address": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Ibn El Rayyan St., New Banha",
+    "address": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Bunn El Rayyan St., New Banha",
     "hoursLabel": "Hours",
     "explore": "Explore",
     "contactLabel": "Contact",
@@ -367,7 +363,7 @@
     },
     "services": {
       "title": "Services",
-      "lead": "Services that make family life easier, from transport to evening and overnight hosting.",
+      "lead": "Services that make family life easier, from transport to evening hosting.",
       "hoursTitle": "Opening hours",
       "academyNote": "Evening academy (courses and foundation classes)"
     },
@@ -409,15 +405,11 @@
         },
         {
           "q": "Where is the nursery?",
-          "a": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Ibn El Rayyan St., New Banha."
+          "a": "Al-Safa & Al-Marwa Tower, El Zohour El Gedida, end of Bunn El Rayyan St., New Banha."
         },
         {
           "q": "Do you offer transport?",
           "a": "Yes, nursery transport with bus supervisors."
-        },
-        {
-          "q": "Do you offer overnight hosting?",
-          "a": "Yes, your child can stay the night, for ages up to pre-school. Contact us for times and conditions."
         },
         {
           "q": "Is there a doctor at the nursery?",
@@ -438,7 +430,9 @@
       "lead": "Book a visit or ask us anything.",
       "detailsTitle": "Contact details",
       "mapPending": "Map",
-      "phonePending": "Phone and WhatsApp"
+      "phonePending": "Phone",
+      "landline": "Landline",
+      "mobile": "Mobile"
     },
     "privacy": {
       "title": "Privacy policy",
@@ -639,7 +633,6 @@
       "title": "Evening academy",
       "body": "Evening courses such as reading and writing foundations, English with Jolly Phonics, and Quran memorisation."
     },
-    "overnight": "9pm to 7am by advance booking, with a night supervisor and a prepared sleep room.",
     "days": "Saturday to Thursday",
     "documents": [
       "Copy of the child's birth certificate",
@@ -649,7 +642,6 @@
       "Health information form"
     ],
     "fees": "Fees are explained at the interview, based on the program and services you choose.",
-    "phone": "01X XXXX XXXX",
     "email": "info@dumbo-nursery.com",
     "social": "@dumbo.nursery",
     "mapNote": "Approximate location in New Banha",
