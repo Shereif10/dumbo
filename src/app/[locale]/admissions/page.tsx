@@ -5,7 +5,6 @@ import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/lib/metadata";
 import { ShapedPhoto } from "@/components/Shapes";
 import { PageHero, Section, buttonClass } from "@/components/ui";
-import { DraftBlock } from "@/components/Draft";
 import { bookHref } from "@/components/nav";
 
 export async function generateMetadata(props: PageProps<"/[locale]/admissions">): Promise<Metadata> {
@@ -48,24 +47,24 @@ export default async function AdmissionsPage() {
           </div>
           <div className="rounded-[var(--radius-card)] bg-white p-7">
             <h2 className="text-xl font-bold">{t("pages.admissions.detailsTitle")}</h2>
-            <DraftBlock className="mt-5">
+            <div className="mt-5">
               <h3 className="font-bold">{t("pages.admissions.details.ages")}</h3>
               <ul className="mt-2 space-y-1">
-                {(["baby", "toddler", "preschool"] as const).map((k) => (
+                {(["baby", "toddler", "nursery", "preschool"] as const).map((k) => (
                   <li key={k}>
-                    <span className="font-semibold">{t(`programs.items.${k}.title`)}:</span> {t(`draft.ages.${k}`)}
+                    <span className="font-semibold">{t(`programs.items.${k}.title`)}:</span> {t(`programs.ages.${k}`)}
                   </li>
                 ))}
               </ul>
               <h3 className="mt-5 font-bold">{t("pages.admissions.details.documents")}</h3>
               <ul className="mt-2 list-disc space-y-1 ps-5">
-                {(t.raw("draft.documents") as string[]).map((doc) => (
+                {(t.raw("pages.admissions.documents") as string[]).map((doc) => (
                   <li key={doc}>{doc}</li>
                 ))}
               </ul>
               <h3 className="mt-5 font-bold">{t("pages.admissions.details.fees")}</h3>
-              <p className="mt-2">{t("draft.fees")}</p>
-            </DraftBlock>
+              <p className="mt-2">{t("pages.admissions.feesNote")}</p>
+            </div>
           </div>
         </div>
       </Section>

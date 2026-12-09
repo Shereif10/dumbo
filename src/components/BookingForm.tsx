@@ -141,6 +141,7 @@ export function BookingForm() {
             <option value="" disabled>{t("visit.form.programPlaceholder")}</option>
             <option value="baby">{t("programs.items.baby.title")}</option>
             <option value="toddler">{t("programs.items.toddler.title")}</option>
+            <option value="nursery">{t("programs.items.nursery.title")}</option>
             <option value="preschool">{t("programs.items.preschool.title")}</option>
             <option value="unsure">{t("visit.form.notSure")}</option>
           </select>

@@ -5,7 +5,6 @@ export const navItems = [
   { key: "facilities", href: "/facilities" },
   { key: "safety", href: "/safety" },
   { key: "services", href: "/services" },
-  { key: "team", href: "/team" },
   { key: "gallery", href: "/gallery" },
   { key: "admissions", href: "/admissions" },
   { key: "contact", href: "/contact" },

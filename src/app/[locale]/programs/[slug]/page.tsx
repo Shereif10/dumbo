@@ -6,7 +6,6 @@ import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/metadata";
 import { Section, buttonClass } from "@/components/ui";
-import { Draft, DraftBlock } from "@/components/Draft";
 import { programs, type ProgramKey } from "@/components/sections/Programs";
 import { Backdrop, ShapedPhoto } from "@/components/Shapes";
 import { bookHref } from "@/components/nav";
@@ -58,8 +57,7 @@ export default async function ProgramPage(props: PageProps<"/[locale]/programs/[
           <p className="mt-4 max-w-2xl text-lg md:text-xl">{t(`programs.items.${slug}.body`)}</p>
           <div className="mt-6 flex flex-wrap items-center gap-2">
             <span className="font-semibold">{t("programs.ageLabel")}:</span>
-            <span className="text-lg">{t(`draft.ages.${slug}`)}</span>
-            <Draft />
+            <span className="text-lg">{t(`programs.ages.${slug}`)}</span>
           </div>
           </div>
           <div className="relative mx-auto w-full max-w-sm lg:me-0">
@@ -90,20 +88,13 @@ export default async function ProgramPage(props: PageProps<"/[locale]/programs/[
               </div>
               <p className="mt-3">{t(`pages.programs.rooms.${slug}`)}</p>
             </div>
-            <DraftBlock className="bg-cream">
+            <div className="rounded-[var(--radius-card)] bg-cream p-7">
               <div className="flex items-center gap-3">
                 <Sun aria-hidden className="size-6 text-ink-blue" />
-                <h2 className="text-xl font-bold">{t("pages.programs.dayTitle")}</h2>
+                <h2 className="text-xl font-bold">{t("pages.programs.scheduleTitle")}</h2>
               </div>
-              <ol className="mt-4 divide-y divide-charcoal/10">
-                {(t.raw(`draft.schedule.${slug}`) as [string, string][]).map(([time, what]) => (
-                  <li key={time} className="grid grid-cols-[4rem_1fr] gap-3 py-2">
-                    <span dir="ltr" className="font-bold text-ink-blue text-start">{time}</span>
-                    <span>{what}</span>
-                  </li>
-                ))}
-              </ol>
-            </DraftBlock>
+              <p className="mt-3">{t("pages.programs.scheduleBody")}</p>
+            </div>
           </div>
         </div>
         <Link href={bookHref} className={buttonClass("primary", "mt-10")}>

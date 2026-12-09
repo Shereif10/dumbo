@@ -3,6 +3,7 @@ import { type BookingValues, normalizePhone } from "@/lib/booking";
 const programLabel: Record<string, string> = {
   baby: "Baby Class",
   toddler: "Toddler Class",
+  nursery: "Nursery Class",
   preschool: "Preschool",
   unsure: "Not sure / مش متأكد",
 };

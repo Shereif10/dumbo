@@ -4,12 +4,11 @@ import { getTranslations } from "next-intl/server";
 import { pageMetadata } from "@/lib/metadata";
 import { photos, type PhotoKey } from "@/config/photos";
 import { PageHero, Section } from "@/components/ui";
-import { Draft } from "@/components/Draft";
 import { asset } from "@/lib/asset";
 
 export async function generateMetadata(props: PageProps<"/[locale]/gallery">): Promise<Metadata> {
   const { locale } = await props.params;
-  return pageMetadata(locale, "/gallery", "draft.gallery.title", "draft.gallery.lead");
+  return pageMetadata(locale, "/gallery", "pages.gallery.title", "pages.gallery.lead");
 }
 
 /** Mix of illustrative photos and brand uniform images until the real shoot. */
@@ -39,11 +38,8 @@ export default async function GalleryPage() {
   const t = await getTranslations();
   return (
     <>
-      <PageHero title={t("draft.gallery.title")} lead={t("draft.gallery.lead")} tone="yellow">
-        <p className="mt-4 flex flex-wrap items-center gap-2 font-semibold">
-          <Draft />
-          {t("home.photoNote")}
-        </p>
+      <PageHero title={t("pages.gallery.title")} lead={t("pages.gallery.lead")} tone="yellow">
+        <p className="mt-4 font-semibold">{t("home.photoNote")}</p>
       </PageHero>
       <Section>
         <ul className="columns-1 gap-5 sm:columns-2 lg:columns-3">

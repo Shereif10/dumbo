@@ -5,7 +5,6 @@ import { pageMetadata } from "@/lib/metadata";
 import { ShapedPhoto } from "@/components/Shapes";
 import { site, telHref } from "@/config/site";
 import { PageHero, Section } from "@/components/ui";
-import { Draft } from "@/components/Draft";
 import { Visit } from "@/components/sections/Visit";
 
 export async function generateMetadata(props: PageProps<"/[locale]/contact">): Promise<Metadata> {
@@ -31,8 +30,7 @@ export default async function ContactPage() {
             <Clock aria-hidden className="size-6 text-ink-blue" />
             <h3 className="mt-3 font-bold">{t("footer.hoursLabel")}</h3>
             <p className="mt-1">{t("hero.morning")}</p>
-            <p>{t("hero.evening")}</p>
-            <p className="mt-1 flex flex-wrap items-center gap-2">{t("draft.days")} <Draft /></p>
+            <p>{t("hero.days")}</p>
           </div>
           <div className="rounded-[var(--radius-card)] bg-white p-6 ring-1 ring-charcoal/5">
             <Phone aria-hidden className="size-6 text-ink-blue" />
@@ -46,37 +44,18 @@ export default async function ContactPage() {
                   </a>
                 </li>
               ))}
-              {site.email ? (
-                <li dir="ltr" className="text-start">{site.email}</li>
-              ) : (
-                <li className="flex flex-wrap items-center gap-2">
-                  <span dir="ltr">{t("draft.email")}</span>
-                  <Draft />
-                </li>
+              {site.email && (
+                <li dir="ltr" className="text-start"><a href={`mailto:${site.email}`} className="font-semibold text-ink-blue hover:underline">{site.email}</a></li>
               )}
             </ul>
           </div>
         </div>
-        {/* Map: approximate area until the exact Google Maps pin is provided. */}
-        <div className="relative mt-5 overflow-hidden rounded-[var(--radius-media)] bg-cream">
-          {site.mapsUrl ? (
-            <a href={site.mapsUrl} className="block p-10 text-center font-semibold text-ink-blue underline">{t("pages.contact.mapPending")}</a>
-          ) : (
-            <>
-              <iframe
-                title={t("draft.mapNote")}
-                src="https://maps.google.com/maps?q=%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9&z=14&output=embed"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="aspect-[16/9] w-full border-0 md:aspect-[16/7]"
-              />
-              <p className="absolute start-4 top-4 flex items-center gap-2 rounded-full bg-white/90 px-3 py-1.5 text-sm font-semibold shadow">
-                <Draft />
-                {t("draft.mapNote")}
-              </p>
-            </>
-          )}
-        </div>
+        {site.mapsUrl && (
+          <a href={site.mapsUrl} className="mt-5 flex items-center justify-center gap-3 rounded-[var(--radius-media)] bg-cream p-10 text-center font-semibold text-ink-blue underline">
+            <MapPin aria-hidden className="size-6" />
+            {t("pages.contact.mapLink")}
+          </a>
+        )}
       </Section>
     </>
   );

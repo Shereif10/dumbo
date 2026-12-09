@@ -4,8 +4,7 @@ import { siteUrl } from "@/lib/seo";
 
 /**
  * schema.org ChildCare (a LocalBusiness) for the nursery.
- * Only confirmed facts. Opening days and geo coordinates are added once
- * the nursery confirms them (openingHoursSpecification needs days of the week).
+ * Only confirmed facts. Geo coordinates are added once the nursery confirms them.
  */
 export async function StructuredData({ locale }: { locale: string }) {
   const t = await getTranslations({ locale });
@@ -23,13 +22,19 @@ export async function StructuredData({ locale }: { locale: string }) {
     logo: `${siteUrl}/brand/dumbo-lockup-blue.svg`,
     image: `${siteUrl}/og.png`,
     inLanguage: locale,
-    knowsLanguage: ["ar", "en", "fr", "de"],
+    knowsLanguage: ["ar", "en"],
     address: {
       "@type": "PostalAddress",
       streetAddress: t("footer.address"),
       addressLocality: locale === "ar" ? "بنها الجديدة" : "New Banha",
       addressRegion: locale === "ar" ? "القليوبية" : "Qalyubia",
       addressCountry: "EG",
+    },
+    openingHoursSpecification: {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
+      opens: "07:30",
+      closes: "14:30",
     },
     ...(site.phones.length ? { telephone: site.phones.map((p) => intlPhone(p.number)) } : {}),
     ...(site.email ? { email: site.email } : {}),

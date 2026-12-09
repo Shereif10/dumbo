@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { ShapedPhoto } from "../Shapes";
 import { DisplayHeading, Eyebrow, Section } from "../ui";
 
-const items = ["montessori", "languages", "safety", "health", "transport", "hosting"] as const;
+const items = ["montessori", "languages", "safety", "health", "transport", "saturday"] as const;
 
 /** "01 / The DUMBO way": arch photo + numbered differentiators (Figma section 01). */
 export async function Why() {

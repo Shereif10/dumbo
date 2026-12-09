@@ -1,6 +1,6 @@
 /** Shared types and validation for the booking form (used by client and server). */
 
-export const programOptions = ["baby", "toddler", "preschool", "unsure"] as const;
+export const programOptions = ["baby", "toddler", "nursery", "preschool", "unsure"] as const;
 export const contactTimeOptions = ["morning", "afternoon", "evening"] as const;
 
 export type BookingField = "parentName" | "phone" | "childAge" | "program" | "consent";

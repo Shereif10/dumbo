@@ -10,10 +10,10 @@ export const site = {
     { key: "mobile", number: "01515290389" },
   ] as const,
   whatsapp: "201515290389" as string | null, // digits only, international format (same as the mobile)
-  email: null as string | null,
+  email: "dumbocollege@gmail.com" as string | null,
   instagram: null as string | null,
   facebook: null as string | null,
-  mapsUrl: null as string | null,
+  mapsUrl: "https://maps.app.goo.gl/JPDeBvmVTS6G5CzZ9?g_st=ac" as string | null,
 };
 
 export function whatsappHref(): string | null {

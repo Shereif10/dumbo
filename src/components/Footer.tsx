@@ -5,12 +5,11 @@ import { ArrowLeft, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-rea
 import { Link } from "@/i18n/navigation";
 import { site, telHref, whatsappHref } from "@/config/site";
 import { bookHref } from "./nav";
-import { Draft } from "./Draft";
 import { Flower } from "./Shapes";
 import { buttonClass } from "./ui";
 import { asset } from "@/lib/asset";
 
-const discover = ["about", "programs", "learning", "facilities", "safety", "services", "team", "gallery"] as const;
+const discover = ["about", "programs", "learning", "facilities", "safety", "services", "gallery"] as const;
 const parents = [
   { key: "admissions", href: "/admissions" },
   { key: "contact", href: "/contact" },
@@ -107,7 +106,6 @@ export async function Footer() {
               <SocialLink href={site.facebook} label="Facebook">
                 <FacebookIcon />
               </SocialLink>
-              {!site.instagram && !site.facebook && <Draft tone="dark" className="ms-1" />}
             </div>
           </div>
 
@@ -158,7 +156,7 @@ export async function Footer() {
               </ContactRow>
               <ContactRow icon={<Clock aria-hidden className="size-4" />}>
                 <p>{t("hero.morning")}</p>
-                <p>{t("hero.evening")}</p>
+                <p>{t("hero.days")}</p>
               </ContactRow>
               <ContactRow icon={<Phone aria-hidden className="size-4" />}>
                 {site.phones.map((p) => (
@@ -170,13 +168,8 @@ export async function Footer() {
                 ))}
               </ContactRow>
               <ContactRow icon={<Mail aria-hidden className="size-4" />}>
-                <p dir="ltr" className="truncate text-start">{site.email ?? t("draft.email")}</p>
+                <p dir="ltr" className="truncate text-start">{site.email}</p>
               </ContactRow>
-              {!site.email && (
-                <li>
-                  <Draft tone="dark" />
-                </li>
-              )}
             </ul>
           </div>
         </div>
@@ -189,7 +182,7 @@ export async function Footer() {
             © {year} {t("footer.rights")}
           </p>
           <p className="max-w-2xl text-xs leading-relaxed md:text-end">
-            {t("home.photoNote")} {t("draft.legend")}
+            {t("home.photoNote")}
           </p>
         </div>
       </div>

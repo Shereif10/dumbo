@@ -3,9 +3,8 @@ import { BookOpen, Dumbbell, FlaskConical, Hand, Palette, Users } from "lucide-r
 import type { PhotoKey } from "@/config/photos";
 import { Flower, ShapedPhoto, Sticker } from "../Shapes";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
-import { DraftBlock } from "../Draft";
 
-const subjects = ["montessori", "english", "arabic", "french", "german", "quran", "problemSolving"] as const;
+const subjects = ["montessori", "english", "arabic", "quran", "problemSolving"] as const;
 
 const activities = [
   { key: "art", Icon: Palette },
@@ -53,10 +52,11 @@ export async function Learning({ withHeading = true, moreHref }: { withHeading?:
                 </li>
               ))}
             </ul>
-            <DraftBlock className="mt-8 bg-offwhite/60">
+            <div className="mt-8 rounded-[var(--radius-card)] bg-offwhite/60 p-6">
               <p className="font-bold">{t("learning.curriculumNote")}</p>
-              <p className="mt-1">{t("draft.curriculum")}</p>
-            </DraftBlock>
+              <p className="mt-1">{t("learning.curriculum")}</p>
+              <p className="mt-3 font-bold">{t("learning.curriculumTagline")}</p>
+            </div>
           </div>
         </div>
       </Section>

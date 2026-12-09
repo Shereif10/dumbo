@@ -1,10 +1,10 @@
 import { getTranslations } from "next-intl/server";
-import { Bus, Sunset } from "lucide-react";
+import { Bus, CalendarDays } from "lucide-react";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
 
 const services = [
   { key: "transport", Icon: Bus, tone: "bg-yellow" },
-  { key: "evening", Icon: Sunset, tone: "bg-pink" },
+  { key: "saturday", Icon: CalendarDays, tone: "bg-pink" },
 ] as const;
 
 export async function Services({ withHeading = true, moreHref }: { withHeading?: boolean; moreHref?: string }) {

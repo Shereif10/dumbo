@@ -10,6 +10,7 @@ export const indexablePaths = [
   "/programs",
   "/programs/baby",
   "/programs/toddler",
+  "/programs/nursery",
   "/programs/preschool",
   "/learning",
   "/facilities",
@@ -17,7 +18,6 @@ export const indexablePaths = [
   "/services",
   "/admissions",
   "/contact",
-  "/team",
   "/gallery",
   "/privacy",
 ] as const;

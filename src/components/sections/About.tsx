@@ -2,7 +2,6 @@ import { getTranslations } from "next-intl/server";
 import { GraduationCap, MessagesSquare, UserRound } from "lucide-react";
 import { Backdrop, ShapedPhoto } from "../Shapes";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
-import { DraftBlock } from "../Draft";
 
 /** First days / safe separation: photo + text. */
 export async function FirstDays({ index }: { index?: number }) {
@@ -17,17 +16,17 @@ export async function FirstDays({ index }: { index?: number }) {
         <Eyebrow index={index}>{t("firstDays.eyebrow")}</Eyebrow>
         <DisplayHeading>{t("firstDays.title")}</DisplayHeading>
         <p className="mt-5 text-lg md:text-xl">{t("firstDays.body")}</p>
-        <DraftBlock className="mt-8 bg-white/60">
+        <div className="mt-8 rounded-[var(--radius-card)] bg-white/60 p-6">
           <p className="font-bold">{t("firstDays.pendingNote")}</p>
           <ol className="mt-3 space-y-3">
-            {(t.raw("draft.firstDaysSteps") as { title: string; body: string }[]).map((s, i) => (
+            {(t.raw("firstDays.steps") as { title: string; body: string }[]).map((s, i) => (
               <li key={s.title} className="flex gap-3">
                 <span className="inline-flex size-7 shrink-0 items-center justify-center rounded-full bg-charcoal text-sm font-bold text-yellow">{i + 1}</span>
                 <p><span className="font-bold">{s.title}: </span>{s.body}</p>
               </li>
             ))}
           </ol>
-        </DraftBlock>
+        </div>
       </div>
     </div>
   );

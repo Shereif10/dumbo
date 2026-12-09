@@ -1,14 +1,14 @@
 import { getTranslations } from "next-intl/server";
-import { Baby, Footprints, GraduationCap } from "lucide-react";
+import { Baby, Footprints, GraduationCap, Puzzle } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import type { PhotoKey } from "@/config/photos";
 import { ShapedPhoto, Sticker } from "../Shapes";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
-import { Draft } from "../Draft";
 
 export const programs = [
   { key: "baby", Icon: Baby, tone: "bg-pink", photo: "programBaby" as PhotoKey },
   { key: "toddler", Icon: Footprints, tone: "bg-yellow", photo: "programToddler" as PhotoKey },
+  { key: "nursery", Icon: Puzzle, tone: "bg-blue", photo: "discoverWooden" as PhotoKey },
   { key: "preschool", Icon: GraduationCap, tone: "bg-mint", photo: "programPreschool" as PhotoKey },
 ] as const;
 
@@ -51,8 +51,7 @@ export async function Programs({ withHeading = true, moreHref }: { withHeading?:
                   <p>{t(`programs.items.${key}.body`)}</p>
                   <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
                     <span className="font-semibold">{t("programs.ageLabel")}:</span>
-                    <span>{t(`draft.ages.${key}`)}</span>
-                    <Draft />
+                    <span>{t(`programs.ages.${key}`)}</span>
                   </div>
                 </div>
                 <span className="col-start-3 row-start-1 inline-flex size-11 items-center justify-center rounded-full bg-white transition-colors group-hover:bg-charcoal group-hover:text-white md:col-start-4">
