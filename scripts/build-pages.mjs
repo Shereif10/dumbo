@@ -6,7 +6,9 @@ import { spawnSync } from "node:child_process";
 import { existsSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const basePath = process.env.PAGES_BASE_PATH ?? "/dumbo";
+// --root: static build served from a domain root (Firebase Hosting).
+const atRoot = process.argv.includes("--root");
+const basePath = atRoot ? "" : (process.env.PAGES_BASE_PATH ?? "/dumbo");
 const defaultLocale = "en";
 const proxy = join("src", "proxy.ts");
 const parked = join("src", "proxy.ts.pages-build");
@@ -14,7 +16,8 @@ const parked = join("src", "proxy.ts.pages-build");
 const env = {
   ...process.env,
   GITHUB_PAGES: "true",
-  PAGES_BASE_PATH: basePath,
+  PAGES_BASE_PATH: basePath || "/",
+  ...(atRoot && { NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL ?? "https://dumbonursery.com" }),
   SITE_NOINDEX: process.env.SITE_NOINDEX ?? "true",
 };
 
@@ -47,4 +50,4 @@ writeFileSync(join("out", "index.html"), redirectPage("DUMBO Nursery"));
 writeFileSync(join("out", "404.html"), redirectPage("Page not found | DUMBO Nursery"));
 // Serve the _next folder as-is (Jekyll would hide folders starting with "_").
 writeFileSync(join("out", ".nojekyll"), "");
-console.log(`\nStatic site ready in ./out (base path ${basePath}).`);
+console.log(`\nStatic site ready in ./out (base path ${basePath || "/"}).`);

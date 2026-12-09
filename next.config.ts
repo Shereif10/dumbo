@@ -10,12 +10,14 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
  *   (the booking action is swapped for a stub that points to WhatsApp/phone)
  */
 const isPages = process.env.GITHUB_PAGES === "true";
-const basePath = isPages ? (process.env.PAGES_BASE_PATH ?? "/dumbo") : "";
+// "/" means the site sits at the domain root (Firebase / custom domain).
+const pagesBase = process.env.PAGES_BASE_PATH ?? "/dumbo";
+const basePath = isPages && pagesBase !== "/" ? pagesBase : "";
 
 const nextConfig: NextConfig = {
   ...(isPages && {
     output: "export",
-    basePath,
+    ...(basePath && { basePath }),
     trailingSlash: true,
     images: { unoptimized: true },
   }),
