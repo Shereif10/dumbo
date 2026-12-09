@@ -3,12 +3,11 @@
 import { headers } from "next/headers";
 import {
   type BookingState,
-  type BookingValues,
-  normalizePhone,
   readValues,
   sanitize,
   validate,
 } from "@/lib/booking";
+import { bookingEmailText, bookingSubject } from "@/lib/booking-email";
 
 const MIN_FILL_MS = 3000; // faster than this is almost certainly a bot
 const WINDOW_MS = 10 * 60 * 1000;
@@ -73,27 +72,6 @@ function clientIp(h: Headers): string {
   return chain?.at(-1) ?? "unknown";
 }
 
-const programLabel: Record<string, string> = {
-  baby: "Baby Class",
-  toddler: "Toddler Class",
-  preschool: "Preschool",
-  unsure: "Not sure / مش متأكد",
-};
-
-function emailText(v: BookingValues, locale: string): string {
-  return [
-    `New visit request (${locale.toUpperCase()} site)`,
-    "",
-    `Parent: ${v.parentName}`,
-    `Phone: ${normalizePhone(v.phone)}${v.isWhatsapp ? " (WhatsApp)" : ""}`,
-    `Child's age: ${v.childAge}`,
-    `Class: ${programLabel[v.program] ?? v.program}`,
-    `Best time to call: ${v.contactTime || "-"}`,
-    "",
-    v.message ? `Message:\n${v.message}` : "No message.",
-  ].join("\n");
-}
-
 async function sendEmail(subject: string, text: string): Promise<"sent" | "notConfigured" | "failed"> {
   const key = process.env.RESEND_API_KEY;
   const to = process.env.BOOKING_TO_EMAIL;
@@ -137,13 +115,13 @@ export async function submitBooking(_prev: BookingState, form: FormData): Promis
     return { status: "error", reason: "rateLimited", values };
   }
 
-  const result = await sendEmail(`طلب زيارة جديد — ${values.parentName}`, emailText(values, locale));
+  const result = await sendEmail(bookingSubject(values), bookingEmailText(values, locale));
   if (result === "sent") recordSend();
 
   if (result === "notConfigured") {
     if (process.env.NODE_ENV !== "production") {
       // Local development: show the request in the server log instead of emailing.
-      console.info("[booking] email not configured; request received:\n" + emailText(values, locale));
+      console.info("[booking] email not configured; request received:\n" + bookingEmailText(values, locale));
       return { status: "success" };
     }
     console.error("[booking] RESEND_API_KEY / BOOKING_TO_EMAIL / BOOKING_FROM_EMAIL missing");

@@ -1,0 +1,9 @@
+name = "dumbo-booking"
+main = "index.ts"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+BOOKING_TO_EMAIL = "dumbocollege@gmail.com"
+BOOKING_FROM_EMAIL = "DUMBO Website <bookings@dumbonursery.com>"
+ALLOWED_ORIGINS = "https://dumbonursery.com,https://www.dumbonursery.com"

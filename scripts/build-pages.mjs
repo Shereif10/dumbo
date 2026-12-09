@@ -18,6 +18,7 @@ const env = {
   GITHUB_PAGES: "true",
   PAGES_BASE_PATH: basePath || "/",
   ...(atRoot && { NEXT_PUBLIC_SITE_URL: process.env.NEXT_PUBLIC_SITE_URL ?? "https://dumbonursery.com" }),
+  ...(atRoot && { NEXT_PUBLIC_BOOKING_ENDPOINT: process.env.NEXT_PUBLIC_BOOKING_ENDPOINT ?? "https://dumbo-booking.shereifelswaf7.workers.dev" }),
   SITE_NOINDEX: process.env.SITE_NOINDEX ?? "true",
 };
 
