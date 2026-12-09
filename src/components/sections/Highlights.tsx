@@ -18,7 +18,7 @@ export async function Highlights() {
     t("learning.subjects.montessori"),
     t("learning.subjects.english"),
     t("learning.subjects.arabic"),
-    t("learning.subjects.quran"),
+    t("learning.subjects.values"),
     t("learning.activities.art.title"),
     t("learning.activities.story.title"),
     t("learning.activities.movement.title"),

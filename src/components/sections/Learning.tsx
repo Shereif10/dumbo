@@ -4,7 +4,7 @@ import type { PhotoKey } from "@/config/photos";
 import { Flower, ShapedPhoto, Sticker } from "../Shapes";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
 
-const subjects = ["montessori", "english", "arabic", "quran", "problemSolving"] as const;
+const subjects = ["montessori", "english", "arabic", "values", "problemSolving"] as const;
 
 const activities = [
   { key: "art", Icon: Palette },
