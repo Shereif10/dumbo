@@ -51,7 +51,7 @@ export default async function ContactPage() {
           </div>
         </div>
         {site.mapsUrl && (
-          <a href={site.mapsUrl} className="mt-5 flex items-center justify-center gap-3 rounded-[var(--radius-media)] bg-cream p-10 text-center font-semibold text-ink-blue underline">
+          <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="mt-5 flex items-center justify-center gap-3 rounded-[var(--radius-media)] bg-cream p-10 text-center font-semibold text-ink-blue underline">
             <MapPin aria-hidden className="size-6" />
             {t("pages.contact.mapLink")}
           </a>

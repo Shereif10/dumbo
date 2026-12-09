@@ -33,11 +33,19 @@ function FacebookIcon() {
   );
 }
 
+function TikTokIcon() {
+  return (
+    <svg aria-hidden viewBox="0 0 24 24" className="size-5" fill="currentColor">
+      <path d="M16.6 3c.3 2.3 1.7 3.8 4 4v3.1c-1.4 0-2.8-.4-4-1.2v6.2c0 3.4-2.7 5.5-5.6 5.5C8.1 20.6 6 18.4 6 15.7c0-3.1 2.7-5.3 5.9-4.8v3.1c-1.5-.5-2.8.5-2.8 1.8 0 1 .8 1.9 1.9 1.9 1.2 0 2-.8 2-2.2V3h3.6z" />
+    </svg>
+  );
+}
+
 /** Social button; stays a plain (non-link) icon until the real URL is provided. */
 function SocialLink({ href, label, children }: { href: string | null; label: string; children: ReactNode }) {
   const cls = "inline-flex size-11 items-center justify-center rounded-full bg-white/10 transition-colors";
   return href ? (
-    <a href={href} target="_blank" rel="noopener" aria-label={label} className={`${cls} hover:bg-yellow hover:text-charcoal`}>
+    <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className={`${cls} hover:bg-yellow hover:text-charcoal`}>
       {children}
     </a>
   ) : (
@@ -84,7 +92,7 @@ export async function Footer() {
               <ArrowLeft aria-hidden className="size-5 ltr:rotate-180" />
             </Link>
             {wa && (
-              <a href={wa} target="_blank" rel="noopener" className={buttonClass("whatsapp")}>
+              <a href={wa} target="_blank" rel="noopener noreferrer" className={buttonClass("whatsapp")}>
                 <MessageCircle aria-hidden className="size-5" />
                 {t("common.whatsapp")}
               </a>
@@ -100,12 +108,22 @@ export async function Footer() {
             <p className="mt-5 max-w-xs text-lg leading-relaxed text-white/90">{t("footer.tagline")}</p>
             <p className={`${heading} mt-8 mb-3`}>{t("footer.followUs")}</p>
             <div className="flex items-center gap-2">
-              <SocialLink href={site.instagram} label="Instagram">
-                <InstagramIcon />
-              </SocialLink>
-              <SocialLink href={site.facebook} label="Facebook">
-                <FacebookIcon />
-              </SocialLink>
+              {/* Only networks with a real URL are shown. */}
+              {site.instagram && (
+                <SocialLink href={site.instagram} label="Instagram">
+                  <InstagramIcon />
+                </SocialLink>
+              )}
+              {site.tiktok && (
+                <SocialLink href={site.tiktok} label="TikTok">
+                  <TikTokIcon />
+                </SocialLink>
+              )}
+              {site.facebook && (
+                <SocialLink href={site.facebook} label="Facebook">
+                  <FacebookIcon />
+                </SocialLink>
+              )}
             </div>
           </div>
 
@@ -152,7 +170,13 @@ export async function Footer() {
             <h2 className={heading}>{t("footer.contactLabel")}</h2>
             <ul className="space-y-4 text-white/85">
               <ContactRow icon={<MapPin aria-hidden className="size-4" />}>
-                <p>{t("footer.address")}</p>
+                {site.mapsUrl ? (
+                  <a href={site.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-yellow">
+                    {t("footer.address")}
+                  </a>
+                ) : (
+                  <p>{t("footer.address")}</p>
+                )}
               </ContactRow>
               <ContactRow icon={<Clock aria-hidden className="size-4" />}>
                 <p>{t("hero.morning")}</p>

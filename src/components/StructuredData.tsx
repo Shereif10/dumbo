@@ -8,7 +8,7 @@ import { siteUrl } from "@/lib/seo";
  */
 export async function StructuredData({ locale }: { locale: string }) {
   const t = await getTranslations({ locale });
-  const sameAs = [site.instagram, site.facebook].filter(Boolean);
+  const sameAs = [site.instagram, site.tiktok, site.facebook].filter(Boolean);
 
   const data = {
     "@context": "https://schema.org",

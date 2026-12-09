@@ -11,7 +11,8 @@ export const site = {
   ] as const,
   whatsapp: "201515290389" as string | null, // digits only, international format (same as the mobile)
   email: "dumbocollege@gmail.com" as string | null,
-  instagram: null as string | null,
+  instagram: "https://www.instagram.com/dumbo.college" as string | null,
+  tiktok: "https://www.tiktok.com/@dumbo.collage" as string | null,
   facebook: null as string | null,
   mapsUrl: "https://maps.app.goo.gl/JPDeBvmVTS6G5CzZ9?g_st=ac" as string | null,
 };
