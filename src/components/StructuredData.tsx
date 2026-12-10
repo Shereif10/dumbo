@@ -22,7 +22,7 @@ export async function StructuredData({ locale }: { locale: string }) {
     logo: `${siteUrl}/brand/dumbo-lockup-blue.svg`,
     image: `${siteUrl}/og.png`,
     inLanguage: locale,
-    knowsLanguage: ["ar", "en"],
+    knowsLanguage: ["ar", "en", "de"],
     address: {
       "@type": "PostalAddress",
       streetAddress: t("footer.address"),

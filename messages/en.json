@@ -48,7 +48,7 @@
       },
       "languages": {
         "title": "Languages from the start",
-        "body": "English as a main language and Arabic as the mother tongue, plus Values & Manners."
+        "body": "English as a main language and Arabic as the mother tongue, with German as a separate subject, plus Values & Manners."
       },
       "safety": {
         "title": "Safety in every detail",
@@ -110,6 +110,7 @@
       "montessori": "Montessori",
       "english": "English",
       "arabic": "Arabic",
+      "german": "German",
       "values": "Values & Manners",
       "problemSolving": "Problem-solving"
     },
@@ -364,7 +365,7 @@
           "First steps towards independence"
         ],
         "preschool": [
-          "Languages: English and Arabic",
+          "Languages: English and Arabic, with German as a separate subject",
           "Problem-solving and thinking",
           "Values & Manners",
           "Social skills and independence, ready for school"
@@ -447,7 +448,7 @@
         },
         {
           "q": "Which languages will my child learn?",
-          "a": "English as a main language and Arabic as the mother tongue. We also teach Values & Manners."
+          "a": "English as a main language and Arabic as the mother tongue, with German as a separate subject. We also teach Values & Manners."
         },
         {
           "q": "Who can pick up my child?",

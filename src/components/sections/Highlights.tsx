@@ -7,7 +7,7 @@ import { Counter, WordsMarquee } from "../fx/Motion";
  */
 const stats = [
   { key: "stages", value: 4 }, // Baby, Toddler, Nursery, Preschool
-  { key: "languages", value: 2 }, // English, Arabic
+  { key: "languages", value: 3 }, // English, Arabic, German
   { key: "rooms", value: 8 }, // facilities listed in the brief
   { key: "days", value: 5 }, // Sunday to Thursday
 ] as const;
@@ -18,6 +18,7 @@ export async function Highlights() {
     t("learning.subjects.montessori"),
     t("learning.subjects.english"),
     t("learning.subjects.arabic"),
+    t("learning.subjects.german"),
     t("learning.subjects.values"),
     t("learning.activities.art.title"),
     t("learning.activities.story.title"),
