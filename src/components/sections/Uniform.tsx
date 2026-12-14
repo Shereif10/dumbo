@@ -6,9 +6,9 @@ import { asset } from "@/lib/asset";
 
 /** Uniform images come from the brand identity designs (Dumbo Guideline.pdf). */
 const sets = [
-  { key: "summer", src: asset("/brand/uniform/summer-set.jpg"), w: 1730, h: 909 },
-  { key: "winter", src: asset("/brand/uniform/winter-set.jpg"), w: 1774, h: 887 },
-  { key: "vest", src: asset("/brand/uniform/vest.jpg"), w: 1536, h: 1024 },
+  { key: "summer", src: asset("/brand/uniform/summer-set-cut.webp"), w: 1647, h: 876 },
+  { key: "winter", src: asset("/brand/uniform/winter-set-cut.webp"), w: 1590, h: 870 },
+  { key: "vest", src: asset("/brand/uniform/vest-cut.webp"), w: 1183, h: 813 },
 ] as const;
 
 export async function Uniform() {
@@ -23,7 +23,7 @@ export async function Uniform() {
           <Flower className="absolute -top-4 -end-4 z-10 size-16" color="text-pink" />
           <div className="relative aspect-[4/5] overflow-hidden rounded-[46%_54%_42%_58%/55%_45%_55%_45%]">
             <Image
-              src={asset("/brand/uniform/kids-playground.jpg")}
+              src={asset("/brand/uniform/kids-playground-2.jpg")}
               alt={t("title")}
               fill
               sizes="(min-width: 1024px) 420px, 85vw"
@@ -50,7 +50,6 @@ export async function Uniform() {
               </li>
             ))}
           </ul>
-          <p className="mt-4 text-sm text-charcoal/80">{t("note")}</p>
         </div>
       </div>
     </Section>

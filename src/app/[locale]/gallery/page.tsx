@@ -14,16 +14,16 @@ export async function generateMetadata(props: PageProps<"/[locale]/gallery">): P
 /** Mix of illustrative photos and brand uniform images until the real shoot. */
 const items: ({ photo: PhotoKey } | { src: string; w: number; h: number; altKey: string })[] = [
   { photo: "activityArt" },
-  { src: asset("/brand/uniform/kids-table.jpg"), w: 1122, h: 1402, altKey: "uniform.title" },
+  { src: asset("/brand/uniform/kids-table-2.jpg"), w: 1086, h: 1448, altKey: "uniform.title" },
   { photo: "activityStory" },
   { photo: "programBaby" },
   { src: asset("/brand/uniform/kids-vest.jpg"), w: 1536, h: 1024, altKey: "uniform.items.vest.title" },
   { photo: "learningMontessori" },
   { photo: "activityClay" },
-  { src: asset("/brand/uniform/boy-running.jpg"), w: 1122, h: 1402, altKey: "uniform.items.winter.title" },
+  { src: asset("/brand/uniform/boy-running-2.jpg"), w: 1122, h: 1402, altKey: "uniform.items.winter.title" },
   { photo: "programToddler" },
   { photo: "learningAlphabet" },
-  { src: asset("/brand/uniform/girl-reading.jpg"), w: 1122, h: 1402, altKey: "uniform.items.summer.title" },
+  { src: asset("/brand/uniform/girl-reading-2.jpg"), w: 1122, h: 1402, altKey: "uniform.items.summer.title" },
   { photo: "firstDaysBackpack" },
 ];
 
