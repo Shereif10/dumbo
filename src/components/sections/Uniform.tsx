@@ -8,7 +8,7 @@ import { asset } from "@/lib/asset";
 const sets = [
   { key: "summer", src: asset("/brand/uniform/summer-set-cut.webp"), w: 1647, h: 876 },
   { key: "winter", src: asset("/brand/uniform/winter-set-cut.webp"), w: 1590, h: 870 },
-  { key: "hoodie", src: asset("/brand/uniform/hoodie-cut.webp"), w: 891, h: 1104 },
+  { key: "hoodie", src: asset("/brand/uniform/hoodie-cut2.webp"), w: 1032, h: 1104 },
 ] as const;
 
 export async function Uniform() {
