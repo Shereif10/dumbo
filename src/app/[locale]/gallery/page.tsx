@@ -17,7 +17,6 @@ const items: ({ photo: PhotoKey } | { src: string; w: number; h: number; altKey:
   { src: asset("/brand/uniform/kids-table-2.jpg"), w: 1086, h: 1448, altKey: "uniform.title" },
   { photo: "activityStory" },
   { photo: "programBaby" },
-  { src: asset("/brand/uniform/kids-vest.jpg"), w: 1536, h: 1024, altKey: "uniform.items.vest.title" },
   { photo: "learningMontessori" },
   { photo: "activityClay" },
   { src: asset("/brand/uniform/boy-running-2.jpg"), w: 1122, h: 1402, altKey: "uniform.items.winter.title" },

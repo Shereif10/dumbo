@@ -564,9 +564,9 @@
         "title": "Winter set",
         "body": "Long-sleeve polo and joggers."
       },
-      "vest": {
-        "title": "Vest",
-        "body": "A puffer vest for cooler days."
+      "hoodie": {
+        "title": "Hoodie",
+        "body": "A zip-up hoodie for cooler days."
       }
     }
   }
