@@ -112,6 +112,11 @@
       "arabic": "Arabic",
       "german": "German",
       "values": "Values & Manners",
+      "math": "Math",
+      "science": "Science",
+      "stem": "STEM",
+      "pe": "Physical Education (PE)",
+      "social": "Social Skills & Etiquette",
       "problemSolving": "Problem-solving"
     },
     "curriculumNote": "American International Curriculum",
@@ -144,6 +149,7 @@
     },
     "cornersNote": "Every activity has its own corner, so we can care about the details.",
     "curriculum": "We follow an engaging American-based international curriculum designed to inspire curiosity, encourage creativity, and develop essential skills through fun, interactive, and age-appropriate learning experiences. Our approach nurtures confident, independent, and happy little learners, preparing them for a bright future.",
+    "curriculumSource": "Our programme is built on Richmond (Santillana) international learning materials, which are on the Ministry of Education's approved list.",
     "curriculumTagline": "Learning Today, Leading Tomorrow!"
   },
   "facilities": {

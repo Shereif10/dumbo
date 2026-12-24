@@ -4,7 +4,7 @@ import type { PhotoKey } from "@/config/photos";
 import { Flower, ShapedPhoto, Sticker } from "../Shapes";
 import { DisplayHeading, Eyebrow, MoreLink, Section } from "../ui";
 
-const subjects = ["montessori", "english", "arabic", "german", "values", "problemSolving"] as const;
+const subjects = ["montessori", "english", "arabic", "german", "math", "science", "stem", "pe", "values", "social", "problemSolving"] as const;
 
 const activities = [
   { key: "art", Icon: Palette },
@@ -55,6 +55,7 @@ export async function Learning({ withHeading = true, moreHref }: { withHeading?:
             <div className="mt-8 rounded-[var(--radius-card)] bg-offwhite/60 p-6">
               <p className="font-bold">{t("learning.curriculumNote")}</p>
               <p className="mt-1">{t("learning.curriculum")}</p>
+              <p className="mt-2">{t("learning.curriculumSource")}</p>
               <p className="mt-3 font-bold">{t("learning.curriculumTagline")}</p>
             </div>
           </div>
