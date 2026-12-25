@@ -55,7 +55,6 @@ export async function Learning({ withHeading = true, moreHref }: { withHeading?:
             <div className="mt-8 rounded-[var(--radius-card)] bg-offwhite/60 p-6">
               <p className="font-bold">{t("learning.curriculumNote")}</p>
               <p className="mt-1">{t("learning.curriculum")}</p>
-              <p className="mt-2">{t("learning.curriculumSource")}</p>
               <p className="mt-3 font-bold">{t("learning.curriculumTagline")}</p>
             </div>
           </div>
