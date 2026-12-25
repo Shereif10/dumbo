@@ -77,7 +77,7 @@ export async function Hero() {
             <Clock aria-hidden className="size-4" />
             <dt className="sr-only">{t("hero.hoursLabel")}</dt>
             <dd>
-              {t("hero.days")} · {t("hero.morning")}
+              {t("hero.days")} · {t("hero.morning")} · {t("hero.eveningHours")}
             </dd>
           </div>
           <div className="flex items-center gap-2">

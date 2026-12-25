@@ -30,12 +30,14 @@ export async function StructuredData({ locale }: { locale: string }) {
       addressRegion: locale === "ar" ? "القليوبية" : "Qalyubia",
       addressCountry: "EG",
     },
-    openingHoursSpecification: {
+    openingHoursSpecification: [
+      { opens: "07:30", closes: "14:30" },
+      { opens: "16:00", closes: "21:00" },
+    ].map((h) => ({
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"],
-      opens: "07:30",
-      closes: "14:30",
-    },
+      ...h,
+    })),
     ...(site.phones.length ? { telephone: site.phones.map((p) => intlPhone(p.number)) } : {}),
     ...(site.email ? { email: site.email } : {}),
     ...(sameAs.length ? { sameAs } : {}),

@@ -34,6 +34,7 @@
     "lead": "We care for every child's own needs and personality, in a safe and healthy setting where learning starts with play and discovery.",
     "hoursLabel": "Opening hours",
     "morning": "Morning 7:30am – 2:30pm",
+    "eveningHours": "Evening 4:00pm – 9:00pm",
     "locationLabel": "Location",
     "location": "El Zohour El Gedida, New Banha",
     "days": "Sunday to Thursday"
@@ -438,7 +439,7 @@
       "faq": [
         {
           "q": "What are your opening hours?",
-          "a": "Sunday to Thursday, 7:30am–2:30pm. A Saturday hosting service is also available."
+          "a": "Sunday to Thursday: morning 7:30am–2:30pm and evening 4:00pm–9:00pm. A Saturday hosting service is also available."
         },
         {
           "q": "Where is the nursery?",

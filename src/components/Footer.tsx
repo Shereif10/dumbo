@@ -180,6 +180,7 @@ export async function Footer() {
               </ContactRow>
               <ContactRow icon={<Clock aria-hidden className="size-4" />}>
                 <p>{t("hero.morning")}</p>
+                <p>{t("hero.eveningHours")}</p>
                 <p>{t("hero.days")}</p>
               </ContactRow>
               <ContactRow icon={<Phone aria-hidden className="size-4" />}>
