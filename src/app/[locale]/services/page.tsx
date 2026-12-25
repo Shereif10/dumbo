@@ -26,6 +26,7 @@ export default async function ServicesPage() {
             </div>
             <ul className="mt-4 space-y-2 text-lg">
               <li>{t("hero.morning")}</li>
+              <li>{t("hero.eveningHours")}</li>
               <li>{t("hero.days")}</li>
             </ul>
           </div>

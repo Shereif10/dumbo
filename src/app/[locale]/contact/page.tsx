@@ -30,6 +30,7 @@ export default async function ContactPage() {
             <Clock aria-hidden className="size-6 text-ink-blue" />
             <h3 className="mt-3 font-bold">{t("footer.hoursLabel")}</h3>
             <p className="mt-1">{t("hero.morning")}</p>
+            <p>{t("hero.eveningHours")}</p>
             <p>{t("hero.days")}</p>
           </div>
           <div className="rounded-[var(--radius-card)] bg-white p-6 ring-1 ring-charcoal/5">

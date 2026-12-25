@@ -280,9 +280,9 @@
       "notSure": "Not sure yet",
       "contactTime": "Best time to call",
       "contactTimes": {
-        "morning": "Morning",
+        "morning": "Morning (7:30am – 2:30pm)",
         "afternoon": "Afternoon",
-        "evening": "Evening"
+        "evening": "Evening (4:00pm – 9:00pm)"
       },
       "message": "Message (optional)",
       "consent": "I agree that my details are used only to contact me about this booking.",
